@@ -1,0 +1,105 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suraj Katna | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">Suraj Katna</h2>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="darkModeToggle">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>Hello, I'm <span>Suraj Katna</span></h1>
+        <p>Aspiring Full Stack Developer</p>
+        <button onclick="scrollToSection('contact')">Hire Me</button>
+    </header>
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a graduate from Govt. College Nalagarh and currently learning Full Stack Development from Edusphere Institute.
+            I enjoy creating interactive and user-friendly web applications.
+        </p>
+    </section>
+
+    <section id="education" class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>Graduation - Govt. College Nalagarh</li>
+            <li>Full Stack Development - Edusphere Institute (Ongoing)</li>
+        </ul>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React (Learning)</div>
+            <div class="skill">Node.js (Learning)</div>
+        </div>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio to showcase my skills.</p>
+        </div>
+        <div class="project">
+            <h3>Coming Soon</h3>
+            <p>More projects will be added as I learn.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Suraj Katna</p>
+    </footer>
+
+</body>
+
+<script>
+    // script.js
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+function handleSubmit(e) {
+    e.preventDefault();
+    alert("Message sent successfully!");
+}
+
+const toggle = document.getElementById('darkModeToggle');
+toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+});
+</script>
+</html>
+
